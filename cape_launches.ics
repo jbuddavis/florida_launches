@@ -31,60 +31,10 @@ LOCATION:KSC
 STATUS:To Be Determined
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Falcon 9 Block 5 | SDA Tranche 2 Transport Layer D
-DTSTART:20261231T000000Z
-DTEND:20261231T000000Z
-UID:71df1dd0-d658-4762-b0bc-0fca6886aea7@thespacedevs
-DESCRIPTION:Current date is a placeholder or rough estimation based on unr
- eliable or interpreted sources.
-LOCATION:KSC
-STATUS:To Be Determined
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Falcon 9 Block 5 | SDA Tranche 2 Tracking Layer A
-DTSTART:20261231T000000Z
-DTEND:20261231T000000Z
-UID:0a07a23e-606a-4589-bf3e-c3e41bd4de51@thespacedevs
-DESCRIPTION:Current date is a placeholder or rough estimation based on unr
- eliable or interpreted sources.
-LOCATION:KSC
-STATUS:To Be Determined
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Falcon 9 Block 5 | SDA Tranche 2 Tracking Layer B
-DTSTART:20261231T000000Z
-DTEND:20261231T000000Z
-UID:cb1762f0-90f4-4902-a5f6-655a7ade25bf@thespacedevs
-DESCRIPTION:Current date is a placeholder or rough estimation based on unr
- eliable or interpreted sources.
-LOCATION:KSC
-STATUS:To Be Determined
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Falcon 9 Block 5 | USSF-31
 DTSTART:20261231T000000Z
 DTEND:20261231T000000Z
 UID:4c78e865-8f03-4f47-a081-b507da270d19@thespacedevs
-DESCRIPTION:Current date is a placeholder or rough estimation based on unr
- eliable or interpreted sources.
-LOCATION:KSC
-STATUS:To Be Determined
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Falcon 9 Block 5 | VICTUS SURGO
-DTSTART:20261231T000000Z
-DTEND:20261231T000000Z
-UID:fc1bd321-e502-4d0f-81f4-1926dece81c6@thespacedevs
-DESCRIPTION:Current date is a placeholder or rough estimation based on unr
- eliable or interpreted sources.
-LOCATION:KSC
-STATUS:To Be Determined
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Falcon Heavy | USSF-75
-DTSTART:20261231T000000Z
-DTEND:20261231T000000Z
-UID:c1bd775a-2fff-45bb-9726-765b69817c19@thespacedevs
 DESCRIPTION:Current date is a placeholder or rough estimation based on unr
  eliable or interpreted sources.
 LOCATION:KSC
@@ -246,6 +196,56 @@ SUMMARY:Falcon 9 Block 5 | Turkish Lunar Mission-1 (TLM-1)
 DTSTART:20270430T000000Z
 DTEND:20270430T000000Z
 UID:0d7dd3ae-0750-49be-a6ef-db40fd6ec5a5@thespacedevs
+DESCRIPTION:Current date is a placeholder or rough estimation based on unr
+ eliable or interpreted sources.
+LOCATION:KSC
+STATUS:To Be Determined
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Falcon 9 Block 5 | SDA Tranche 2 Transport Layer I
+DTSTART:20270531T000000Z
+DTEND:20270531T000000Z
+UID:71f2a458-f872-4f82-80d7-c07f9e0a1f97@thespacedevs
+DESCRIPTION:Current date is a placeholder or rough estimation based on unr
+ eliable or interpreted sources.
+LOCATION:KSC
+STATUS:To Be Determined
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Falcon 9 Block 5 | KOMPSAT-7A
+DTSTART:20270630T000000Z
+DTEND:20270630T000000Z
+UID:9642cfef-4687-495a-af2e-2ac81fa1e12a@thespacedevs
+DESCRIPTION:Current date is a placeholder or rough estimation based on unr
+ eliable or interpreted sources.
+LOCATION:KSC
+STATUS:To Be Determined
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Falcon 9 Block 5 | SDA Tranche 2 Transport Layer J
+DTSTART:20270630T000000Z
+DTEND:20270630T000000Z
+UID:f3763818-4d71-403d-a10d-aa549c859b5d@thespacedevs
+DESCRIPTION:Current date is a placeholder or rough estimation based on unr
+ eliable or interpreted sources.
+LOCATION:KSC
+STATUS:To Be Determined
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:New Glenn | Blue Origin HLS LEO Demo
+DTSTART:20270630T000000Z
+DTEND:20270630T000000Z
+UID:48a578ae-7a03-4597-9348-6ec95b4c01d3@thespacedevs
+DESCRIPTION:Current date is a placeholder or rough estimation based on unr
+ eliable or interpreted sources.
+LOCATION:KSC
+STATUS:To Be Determined
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SLS Block 1 | Artemis III
+DTSTART:20270630T000000Z
+DTEND:20270630T000000Z
+UID:8034d81b-af96-460c-a7b7-5c8e7f1a1d86@thespacedevs
 DESCRIPTION:Current date is a placeholder or rough estimation based on unr
  eliable or interpreted sources.
 LOCATION:KSC
