@@ -6,9 +6,10 @@ SUMMARY:Falcon 9 Block 5 | CHORUS
 DTSTART:20261204T125500Z
 DTEND:20261204T132400Z
 UID:8bf5f61e-a7e1-41e6-aede-7b87e4beebab@thespacedevs
-DESCRIPTION:Current T-0 confirmed by official or reliable sources.
+DESCRIPTION:The launch vehicle successfully inserted its payload(s) into t
+ he target orbit(s).
 LOCATION:KSC
-STATUS:Go for Launch
+STATUS:Launch Successful
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Falcon 9 Block 5 | Amazon Leo (LF-04)
