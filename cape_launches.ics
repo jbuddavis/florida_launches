@@ -172,6 +172,16 @@ LOCATION:KSC
 STATUS:To Be Determined
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Starship | Starlink Group 30-1 (Starship Flight 17)
+DTSTART:20270331T000000Z
+DTEND:20270331T000000Z
+UID:edede59d-b2c5-4596-8f5a-78230d7aca4b@thespacedevs
+DESCRIPTION:Current date is a placeholder or rough estimation based on unr
+ eliable or interpreted sources.
+LOCATION:KSC
+STATUS:To Be Determined
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Falcon 9 Block 5 | Bandwagon 6 (Dedicated Mid-Inclination Rideshar
  e)
 DTSTART:20270430T000000Z
@@ -237,16 +247,6 @@ SUMMARY:SLS Block 1 | Artemis III
 DTSTART:20270630T000000Z
 DTEND:20270630T000000Z
 UID:8034d81b-af96-460c-a7b7-5c8e7f1a1d86@thespacedevs
-DESCRIPTION:Current date is a placeholder or rough estimation based on unr
- eliable or interpreted sources.
-LOCATION:KSC
-STATUS:To Be Determined
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Starship | SpaceX HLS LEO Demo
-DTSTART:20270630T000000Z
-DTEND:20270630T000000Z
-UID:b97ec300-56b8-49b1-9a17-43b06bcae6f1@thespacedevs
 DESCRIPTION:Current date is a placeholder or rough estimation based on unr
  eliable or interpreted sources.
 LOCATION:KSC
