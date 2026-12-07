@@ -32,16 +32,6 @@ LOCATION:KSC
 STATUS:To Be Determined
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Falcon Heavy | Griffin Mission One
-DTSTART:20270106T000000Z
-DTEND:20270106T000000Z
-UID:d3bd7fb2-fac6-49fc-ae52-cee07d2fde67@thespacedevs
-DESCRIPTION:Current date is a placeholder or rough estimation based on unr
- eliable or interpreted sources.
-LOCATION:KSC
-STATUS:To Be Determined
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Atlas V N22 | Starliner-1
 DTSTART:20270114T000000Z
 DTEND:20270114T000000Z
@@ -76,6 +66,16 @@ SUMMARY:Falcon 9 Block 5 | SDA Tranche 2 Transport Layer C
 DTSTART:20270131T000000Z
 DTEND:20270131T000000Z
 UID:542a51bb-2351-48b9-98c5-9db130fb4c29@thespacedevs
+DESCRIPTION:Current date is a placeholder or rough estimation based on unr
+ eliable or interpreted sources.
+LOCATION:KSC
+STATUS:To Be Determined
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Falcon Heavy | Griffin Mission One
+DTSTART:20270131T000000Z
+DTEND:20270131T000000Z
+UID:d3bd7fb2-fac6-49fc-ae52-cee07d2fde67@thespacedevs
 DESCRIPTION:Current date is a placeholder or rough estimation based on unr
  eliable or interpreted sources.
 LOCATION:KSC
