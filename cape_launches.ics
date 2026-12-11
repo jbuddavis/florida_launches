@@ -151,6 +151,16 @@ LOCATION:KSC
 STATUS:To Be Determined
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:New Glenn | BlueBird 17-19 (Block 2 #12-14)
+DTSTART:20270331T000000Z
+DTEND:20270331T000000Z
+UID:f0460950-3cb6-4889-8cbe-707f063d0565@thespacedevs
+DESCRIPTION:Current date is a placeholder or rough estimation based on unr
+ eliable or interpreted sources.
+LOCATION:KSC
+STATUS:To Be Determined
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:New Glenn | Blue Moon Pathfinder
 DTSTART:20270331T000000Z
 DTEND:20270331T000000Z
@@ -236,16 +246,6 @@ SUMMARY:New Glenn | Blue Origin HLS LEO Demo
 DTSTART:20270630T000000Z
 DTEND:20270630T000000Z
 UID:48a578ae-7a03-4597-9348-6ec95b4c01d3@thespacedevs
-DESCRIPTION:Current date is a placeholder or rough estimation based on unr
- eliable or interpreted sources.
-LOCATION:KSC
-STATUS:To Be Determined
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SLS Block 1 | Artemis III
-DTSTART:20270630T000000Z
-DTEND:20270630T000000Z
-UID:8034d81b-af96-460c-a7b7-5c8e7f1a1d86@thespacedevs
 DESCRIPTION:Current date is a placeholder or rough estimation based on unr
  eliable or interpreted sources.
 LOCATION:KSC
