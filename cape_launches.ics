@@ -32,13 +32,13 @@ STATUS:To Be Determined
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Atlas V N22 | Starliner-1
-DTSTART:20270114T000000Z
-DTEND:20270114T000000Z
+DTSTART:20270119T193500Z
+DTEND:20270119T193500Z
 UID:07e945c1-2ec6-4d29-a500-1afbe920440f@thespacedevs
-DESCRIPTION:Current date is a placeholder or rough estimation based on unr
- eliable or interpreted sources.
+DESCRIPTION:Awaiting official confirmation - current date is known with so
+ me certainty.
 LOCATION:KSC
-STATUS:To Be Determined
+STATUS:To Be Confirmed
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Falcon 9 Block 5 | Amazon Leo (LF-05)
@@ -81,16 +81,6 @@ LOCATION:KSC
 STATUS:To Be Determined
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:New Glenn | Raven-1
-DTSTART:20270131T000000Z
-DTEND:20270131T000000Z
-UID:a5e81552-ecdd-4d89-b6bd-b594e22ca891@thespacedevs
-DESCRIPTION:Current date is a placeholder or rough estimation based on unr
- eliable or interpreted sources.
-LOCATION:KSC
-STATUS:To Be Determined
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Starship | Starlink Group 30-1 (Starship Flight 17)
 DTSTART:20270131T000000Z
 DTEND:20270131T000000Z
@@ -105,6 +95,16 @@ SUMMARY:Falcon 9 Block 5 | SICRAL 3A
 DTSTART:20270228T000000Z
 DTEND:20270228T000000Z
 UID:8d066e3a-ed12-4997-a5f4-3bc13cf5c8a2@thespacedevs
+DESCRIPTION:Current date is a placeholder or rough estimation based on unr
+ eliable or interpreted sources.
+LOCATION:KSC
+STATUS:To Be Determined
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:New Glenn | Raven-1
+DTSTART:20270228T000000Z
+DTEND:20270228T000000Z
+UID:a5e81552-ecdd-4d89-b6bd-b594e22ca891@thespacedevs
 DESCRIPTION:Current date is a placeholder or rough estimation based on unr
  eliable or interpreted sources.
 LOCATION:KSC
