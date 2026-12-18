@@ -11,26 +11,6 @@ LOCATION:KSC
 STATUS:Go for Launch
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Falcon 9 Block 5 | Globalstar 2-R Mission 2 (x 9)
-DTSTART:20261231T000000Z
-DTEND:20261231T000000Z
-UID:e61d353c-db55-4a57-8184-0fab187231e6@thespacedevs
-DESCRIPTION:Current date is a placeholder or rough estimation based on unr
- eliable or interpreted sources.
-LOCATION:KSC
-STATUS:To Be Determined
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Falcon 9 Block 5 | USSF-31
-DTSTART:20261231T000000Z
-DTEND:20261231T000000Z
-UID:4c78e865-8f03-4f47-a081-b507da270d19@thespacedevs
-DESCRIPTION:Current date is a placeholder or rough estimation based on unr
- eliable or interpreted sources.
-LOCATION:KSC
-STATUS:To Be Determined
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Atlas V N22 | Starliner-1
 DTSTART:20270119T193500Z
 DTEND:20270119T193500Z
@@ -135,6 +115,16 @@ SUMMARY:Falcon 9 Block 5 | BlueBird 14-16 (Block 2 #9-11)
 DTSTART:20270331T000000Z
 DTEND:20270331T000000Z
 UID:11b218b1-5e40-4b9d-854e-50320299239d@thespacedevs
+DESCRIPTION:Current date is a placeholder or rough estimation based on unr
+ eliable or interpreted sources.
+LOCATION:KSC
+STATUS:To Be Determined
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Falcon 9 Block 5 | Globalstar 2-R Mission 2 (x 9)
+DTSTART:20270331T000000Z
+DTEND:20270331T000000Z
+UID:e61d353c-db55-4a57-8184-0fab187231e6@thespacedevs
 DESCRIPTION:Current date is a placeholder or rough estimation based on unr
  eliable or interpreted sources.
 LOCATION:KSC
@@ -246,6 +236,16 @@ SUMMARY:New Glenn | Blue Origin HLS LEO Demo
 DTSTART:20270630T000000Z
 DTEND:20270630T000000Z
 UID:48a578ae-7a03-4597-9348-6ec95b4c01d3@thespacedevs
+DESCRIPTION:Current date is a placeholder or rough estimation based on unr
+ eliable or interpreted sources.
+LOCATION:KSC
+STATUS:To Be Determined
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SLS Block 1 | Artemis III
+DTSTART:20270630T000000Z
+DTEND:20270630T000000Z
+UID:8034d81b-af96-460c-a7b7-5c8e7f1a1d86@thespacedevs
 DESCRIPTION:Current date is a placeholder or rough estimation based on unr
  eliable or interpreted sources.
 LOCATION:KSC
