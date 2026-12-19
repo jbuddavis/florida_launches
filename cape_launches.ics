@@ -6,9 +6,10 @@ SUMMARY:Falcon 9 Block 5 | Amazon Leo (LF-04)
 DTSTART:20261219T085400Z
 DTEND:20261219T111800Z
 UID:9b9db235-8ffb-4569-b09b-0e852ad231a0@thespacedevs
-DESCRIPTION:The launch vehicle has lifted off from the launchpad.
+DESCRIPTION:The launch vehicle successfully inserted its payload(s) into t
+ he target orbit(s).
 LOCATION:KSC
-STATUS:Launch in Flight
+STATUS:Launch Successful
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Atlas V N22 | Starliner-1
@@ -25,6 +26,16 @@ SUMMARY:Falcon 9 Block 5 | Amazon Leo (LF-05)
 DTSTART:20270131T000000Z
 DTEND:20270131T000000Z
 UID:c277ebf9-3ce3-49d6-b212-2f350a2b89ee@thespacedevs
+DESCRIPTION:Current date is a placeholder or rough estimation based on unr
+ eliable or interpreted sources.
+LOCATION:KSC
+STATUS:To Be Determined
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Falcon 9 Block 5 | Amazon Leo (LF-06)
+DTSTART:20270131T000000Z
+DTEND:20270131T000000Z
+UID:602dd99f-c8da-43cb-b984-424ce57a50de@thespacedevs
 DESCRIPTION:Current date is a placeholder or rough estimation based on unr
  eliable or interpreted sources.
 LOCATION:KSC
@@ -236,16 +247,6 @@ SUMMARY:New Glenn | Blue Origin HLS LEO Demo
 DTSTART:20270630T000000Z
 DTEND:20270630T000000Z
 UID:48a578ae-7a03-4597-9348-6ec95b4c01d3@thespacedevs
-DESCRIPTION:Current date is a placeholder or rough estimation based on unr
- eliable or interpreted sources.
-LOCATION:KSC
-STATUS:To Be Determined
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SLS Block 1 | Artemis III
-DTSTART:20270630T000000Z
-DTEND:20270630T000000Z
-UID:8034d81b-af96-460c-a7b7-5c8e7f1a1d86@thespacedevs
 DESCRIPTION:Current date is a placeholder or rough estimation based on unr
  eliable or interpreted sources.
 LOCATION:KSC
