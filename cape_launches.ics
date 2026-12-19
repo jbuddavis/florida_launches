@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Cape Launch Feed//github.com/you//
 BEGIN:VEVENT
 SUMMARY:Falcon 9 Block 5 | Amazon Leo (LF-04)
-DTSTART:20261219T085300Z
+DTSTART:20261219T085400Z
 DTEND:20261219T111800Z
 UID:9b9db235-8ffb-4569-b09b-0e852ad231a0@thespacedevs
 DESCRIPTION:Current T-0 confirmed by official or reliable sources.
