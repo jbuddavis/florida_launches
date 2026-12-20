@@ -2,16 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Cape Launch Feed//github.com/you//
 BEGIN:VEVENT
-SUMMARY:Falcon 9 Block 5 | Amazon Leo (LF-04)
-DTSTART:20261219T085400Z
-DTEND:20261219T111800Z
-UID:9b9db235-8ffb-4569-b09b-0e852ad231a0@thespacedevs
-DESCRIPTION:The launch vehicle successfully inserted its payload(s) into t
- he target orbit(s).
-LOCATION:KSC
-STATUS:Launch Successful
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Atlas V N22 | Starliner-1
 DTSTART:20270119T193500Z
 DTEND:20270119T193500Z
@@ -247,6 +237,16 @@ SUMMARY:New Glenn | Blue Origin HLS LEO Demo
 DTSTART:20270630T000000Z
 DTEND:20270630T000000Z
 UID:48a578ae-7a03-4597-9348-6ec95b4c01d3@thespacedevs
+DESCRIPTION:Current date is a placeholder or rough estimation based on unr
+ eliable or interpreted sources.
+LOCATION:KSC
+STATUS:To Be Determined
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SLS Block 1 | Artemis III
+DTSTART:20270630T000000Z
+DTEND:20270630T000000Z
+UID:8034d81b-af96-460c-a7b7-5c8e7f1a1d86@thespacedevs
 DESCRIPTION:Current date is a placeholder or rough estimation based on unr
  eliable or interpreted sources.
 LOCATION:KSC
