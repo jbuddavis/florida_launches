@@ -32,26 +32,6 @@ LOCATION:KSC
 STATUS:To Be Determined
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Falcon 9 Block 5 | Axiom Space Mission 5
-DTSTART:20270131T000000Z
-DTEND:20270131T000000Z
-UID:de3d5d91-f115-4a86-b923-203a91a08735@thespacedevs
-DESCRIPTION:Current date is a placeholder or rough estimation based on unr
- eliable or interpreted sources.
-LOCATION:KSC
-STATUS:To Be Determined
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Falcon 9 Block 5 | SDA Tranche 2 Transport Layer C
-DTSTART:20270131T000000Z
-DTEND:20270131T000000Z
-UID:542a51bb-2351-48b9-98c5-9db130fb4c29@thespacedevs
-DESCRIPTION:Current date is a placeholder or rough estimation based on unr
- eliable or interpreted sources.
-LOCATION:KSC
-STATUS:To Be Determined
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Starship | Starlink Group 30-1 (Starship Flight 17)
 DTSTART:20270131T000000Z
 DTEND:20270131T000000Z
@@ -203,30 +183,10 @@ LOCATION:KSC
 STATUS:To Be Determined
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Falcon 9 Block 5 | SDA Tranche 2 Transport Layer I
-DTSTART:20270531T000000Z
-DTEND:20270531T000000Z
-UID:71f2a458-f872-4f82-80d7-c07f9e0a1f97@thespacedevs
-DESCRIPTION:Current date is a placeholder or rough estimation based on unr
- eliable or interpreted sources.
-LOCATION:KSC
-STATUS:To Be Determined
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Falcon 9 Block 5 | KOMPSAT-7A
 DTSTART:20270630T000000Z
 DTEND:20270630T000000Z
 UID:9642cfef-4687-495a-af2e-2ac81fa1e12a@thespacedevs
-DESCRIPTION:Current date is a placeholder or rough estimation based on unr
- eliable or interpreted sources.
-LOCATION:KSC
-STATUS:To Be Determined
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Falcon 9 Block 5 | SDA Tranche 2 Transport Layer J
-DTSTART:20270630T000000Z
-DTEND:20270630T000000Z
-UID:f3763818-4d71-403d-a10d-aa549c859b5d@thespacedevs
 DESCRIPTION:Current date is a placeholder or rough estimation based on unr
  eliable or interpreted sources.
 LOCATION:KSC
@@ -247,6 +207,46 @@ SUMMARY:SLS Block 1 | Artemis III
 DTSTART:20270630T000000Z
 DTEND:20270630T000000Z
 UID:8034d81b-af96-460c-a7b7-5c8e7f1a1d86@thespacedevs
+DESCRIPTION:Current date is a placeholder or rough estimation based on unr
+ eliable or interpreted sources.
+LOCATION:KSC
+STATUS:To Be Determined
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Starship | SpaceX HLS LEO Demo
+DTSTART:20270630T000000Z
+DTEND:20270630T000000Z
+UID:b97ec300-56b8-49b1-9a17-43b06bcae6f1@thespacedevs
+DESCRIPTION:Current date is a placeholder or rough estimation based on unr
+ eliable or interpreted sources.
+LOCATION:KSC
+STATUS:To Be Determined
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Falcon 9 Block 5 | Trinity
+DTSTART:20270630T000000Z
+DTEND:20270630T000000Z
+UID:02e34864-4363-4056-b884-9d4a7a9cd5e8@thespacedevs
+DESCRIPTION:Current date is a placeholder or rough estimation based on unr
+ eliable or interpreted sources.
+LOCATION:KSC
+STATUS:To Be Determined
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Vulcan | USSF-95
+DTSTART:20270630T000000Z
+DTEND:20270630T000000Z
+UID:6ef4751b-ac96-450c-8072-ac1ef368d2ec@thespacedevs
+DESCRIPTION:Current date is a placeholder or rough estimation based on unr
+ eliable or interpreted sources.
+LOCATION:KSC
+STATUS:To Be Determined
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Vulcan VC4L | Dream Chaser CRS 2 Flight 1
+DTSTART:20270630T000000Z
+DTEND:20270630T000000Z
+UID:a67b40f9-cfcc-4614-a355-a156280b4bb3@thespacedevs
 DESCRIPTION:Current date is a placeholder or rough estimation based on unr
  eliable or interpreted sources.
 LOCATION:KSC
