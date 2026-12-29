@@ -6,10 +6,9 @@ SUMMARY:Atlas V N22 | Starliner-1
 DTSTART:20270119T193500Z
 DTEND:20270119T193500Z
 UID:07e945c1-2ec6-4d29-a500-1afbe920440f@thespacedevs
-DESCRIPTION:Awaiting official confirmation - current date is known with so
- me certainty.
+DESCRIPTION:Current T-0 confirmed by official or reliable sources.
 LOCATION:KSC
-STATUS:To Be Confirmed
+STATUS:Go for Launch
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Falcon 9 Block 5 | Amazon Leo (LF-05)
